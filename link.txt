@@ -1,0 +1,4 @@
+https://github.com/openai/whisper/discussions/1463
+https://modal.com/blog/how-to-deploy-whisper
+https://github.com/openai/whisper
+https://www.ked.pub/ai/deploy-speech-recognition-model-whisper-on-local/
